@@ -1,0 +1,15 @@
+﻿[dotenv@17.2.3] injecting env (3) from .env -- tip: ΓÜÖ∩╕Å  load multiple .env files with { path: ['.env.local', '.env'] }
+Server running on port 5000
+MongoParseError: options usenewurlparser, useunifiedtopology are not supported
+    at parseOptions (E:\SecureMate\backend\node_modules\mongodb\lib\connection_string.js:272:15)
+    at new MongoClient (E:\SecureMate\backend\node_modules\mongodb\lib\mongo_client.js:67:61)
+    at NativeConnection.createClient (E:\SecureMate\backend\node_modules\mongoose\lib\drivers\node-mongodb-native\connection.js:334:14)
+    at NativeConnection.openUri (E:\SecureMate\backend\node_modules\mongoose\lib\connection.js:1075:34)
+    at Mongoose.connect (E:\SecureMate\backend\node_modules\mongoose\lib\mongoose.js:451:15)
+    at Object.<anonymous> (E:\SecureMate\backend\server.js:16:10)
+    at Module._compile (node:internal/modules/cjs/loader:1761:14)
+    at Object..js (node:internal/modules/cjs/loader:1893:10)
+    at Module.load (node:internal/modules/cjs/loader:1481:32)
+    at Module._load (node:internal/modules/cjs/loader:1300:12) {
+  errorLabelSet: Set(0) {}
+}
